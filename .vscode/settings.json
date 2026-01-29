@@ -1,9 +1,7 @@
 {
     "[python]": {
-        "diffEditor.ignoreTrimWhitespace": false,
-        "editor.defaultColorDecorators": "auto",
-        "editor.formatOnType": true,
-        "editor.wordBasedSuggestions": "allDocuments"
+        "editor.defaultFormatter": "ms-python.autopep8",
+        "editor.formatOnSave": true
     },
     "python-envs.pythonProjects": []
 }
